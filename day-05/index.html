@@ -22,11 +22,16 @@
 
         th, td {
             white-space: nowrap;
+            padding: 6px;
+        }
+        table {
+            border:1px solid rgb(172, 174, 198);
+            border-spacing:0;
         }
     </style>
 </head>
 <body>
-    <table border="1" cellpadding="5px" cellspacing="0">
+    <table>
         <caption>My Weekly Class Timetable</caption>
             <thead>
                 <tr>
@@ -125,13 +130,18 @@
                 </tr>
 
             </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="6">Class Name: SS2 Gold</td>
+                </tr>
+                <tr>
+                    <td colspan="6">Note: DT - Digital Technologies, CHS - Citizenship and Heritage Studies, F. Maths - Further Maths</td>
+                </tr>
+            </tfoot>
     </table>
 
-    <tfoot>
-       <tr>Class Name: SS2 Gold</tr>
-       <br><br>
-       <tr>Note: DT - Digital Technologies, CHS - Citizenship and Heritage Studies, F. Maths - Further Maths</tr>
-    </tfoot>
+    
 
 </body>
 </html>
