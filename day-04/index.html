@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #333;
+        }
+        div {
+            margin-top: 40px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 8px 10px;
+        }
+        .box {
+            width:fit-content
+        }
+        h2, a, figcaption {
+            color:white
+        }
+        div h2 {
+            color: black;
+        }
+        .video-box {
+            width: fit-content;
+            background: white;
+            padding: 1rem;
+        }
+        .video-box iframe {
+            display: block;   /* removes the small gap iframes leave below them */
+            width: 360px;
+            height: 215px;
+            max-width: 100%;  /* still shrinks on small screens */
+        }
+    </style>
+</head>
+<body>
+    <h2>Image</h2>
+    <figure>
+        <a href="https://unsplash.com/photos/a-window-with-a-view-of-the-clouds-outside-3N-FQ2Viy_k" target="_blank">
+            <img src="images/image1.jpg" alt="Window view" title="Window view" width="600px" height="400px">
+        </a>
+     <figcaption>A dim room with an arched wooden window that opens onto pink sky and clouds. A small table sits in the middle with a tiny cup on it, and sunlight slants across the floor. It feels quiet and a little dreamlike, like a room floating above the clouds.</figcaption>
+    </figure>
+
+    <div class="box">
+        <h2>Audio</h2>
+        <audio controls src="media/alex_kizenkov-dark-engine-logo-141942.mp3">
+            <source src="media/alex_kizenkov-dark-engine-logo-141942.mp3" type="audio/mp3">
+        </audio>
+    </div>
+
+    <div class="box">
+        <h2>Video</h2>
+        <video poster="../../images.jpg" width="400" height="200" controls>
+            <source src="media/mov_bbb.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="video-box">
+        <h2>iframe YT Video</h2>
+        <iframe title="YouTube video player" width="360" height="215" src="https://www.youtube.com/embed/YE7VzlLtp-4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+</body>
+</html>

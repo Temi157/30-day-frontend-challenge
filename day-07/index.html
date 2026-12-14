@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Semantic HTML Practice">
+    <meta name="author" content="Temiloluwa">
+    <title>My Favorite Things</title>
+    <link rel="icon" href="download.png?v=2" type="image/png">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background: #e7f0f4;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #3032a4, #5f5c7c );
+            text-align: center;
+            padding: 55px 80px;
+            color: white;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        nav {
+            background: white;
+            display: flex;
+            gap: 9px;
+            justify-content: center;
+            padding: 8px 18px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            margin-top: 0;
+        }
+
+        nav a {
+            background-color: #e4def7;
+            border: 1px solid #c9d9e0;
+            padding: 7px 10px;
+            border-radius: 6px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        a {
+            color:#5f60a8;
+            text-decoration: none;
+        }
+
+        li {
+            margin-left: 15px;
+        }
+
+        section {
+            background: #d5d1e0;
+            padding: 20px 40px;
+            border-radius: 20px;
+            margin: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        article {
+            background: #d5d1e0;
+            padding: 20px 40px;
+            border-radius: 20px;
+            margin: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        aside {
+            background: white;
+            border-left: 6px solid #3032a4;
+            padding: 20px 30px;
+            margin: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        aside h2 {
+            color: #3032a4;
+            margin-bottom: 10px;
+        }
+
+        aside ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        aside li {
+            margin-left: 0;
+            padding: 4px 0;
+        }
+
+        footer {
+            background: #3032a4;
+            text-align: center;
+            padding: 40px 70px;
+            color: white;
+            margin-top: 70px;
+        }
+    </style>
+</head>
+<body>
+    
+        <header>
+            <h1>My Favorite Things</h1>
+        </header>
+
+        <nav>
+            <a href="#hobby">Hobbies</a>
+            <a href="#favfoods">Best Foods</a>
+            <a href="#goals">Goals</a>
+        </nav>
+    <main>
+
+        <article>
+            <h3>Profile</h3>
+
+            <br>
+
+            <p>
+                Hi, I'm Temiloluwa. I love coding and building web applications for all kinds of purposes,
+                and I'm looking forward to studying at UNILAG soon.
+                When I'm not at my keyboard, you'll find me watching football, playing video games to unwind or
+                just listening to music to relax.
+            </p>
+        </article>
+        <!--Favorite Foods-->
+        <section id="favfoods">
+            <h2>Favorite Foods</h2>
+
+            <br>
+
+            <p>Here are some of my favorite foods:</p>
+            <ol>
+                <li>Rice
+                    <ul style="list-style-type: square;">
+                        <li><em>Jollof</em> Rice</li>
+                        <li><em>Fried</em> Rice</li>
+                    </ul>
+                </li>
+                <li>Beans</li>
+                <li>Bread</li>
+            </ol>
+        </section>
+
+        <br>
+        <hr>
+
+        <!--Hobbies-->
+        <section id="hobby">
+            <h2>Hobbies</h2>
+
+            <br>
+
+            <p>Here are some of my favorite hobbies:</p>
+            <ol>
+                <li>Playing Video Games</li>
+                <li>Watching <strong>Football</strong></li>
+                <li>Reading</li>
+                <li>Listening to <em>Music</em></li>
+                <li>Coding</li>
+            </ol>
+        </section>
+
+        <br>
+        <hr>
+
+        <!--Goals-->
+        <section id="goals">
+            <h2>Goals</h2>
+
+            <br>
+
+            <p>Here are some of my Goals:</p>
+            <ol>
+                <li>Graduate TS Academy with a <mark>certificate</mark></li>
+                <li>Master <abbr title="HyperText Markup Language">HTML</abbr>, <abbr title="Cascading Style Sheets">CSS</abbr>, and JavaScript</li>
+                <li>Build multiple web applications</li>
+            </ol>
+        </section>
+
+        <br>
+
+        <aside>
+            <h2>Fun Facts</h2>
+            <ul>
+              <li>Favourite team: Manchester City</li>
+              <li>Best game so far: Free Fire</li>
+              <li>Tools I use: HTML, CSS (majorly)</li>
+            </ul>
+        </aside>
+    </main>
+
+    <br>
+
+    <footer>
+        <p>Temiloluwa Soyinka</p>
+        <p>&copy; 2026</p>
+    </footer>
+</body>
+</html>

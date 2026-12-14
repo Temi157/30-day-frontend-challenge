@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0;
+            padding: 20px;
+        }
+        label {
+            margin-bottom: 5px;
+            width:fit-content;
+        }
+        input, textarea {
+            width: 130%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width:fit-content;
+        }
+        button[type="submit"] {
+            background-color: #54c463;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 3px;
+        }
+        button[type="submit"]:hover {
+            background-color: #4CAF59;
+        }
+        button[type="reset"] {
+            background-color: #54c463;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 3px;
+        }
+        button[type="reset"]:hover {
+            background-color: #4CAF59;
+        }
+        select {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student details</legend>
+
+      <label for="fullname">Full name</label>
+      <input type="text" id="fullname" name="fullname" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="example@gmail.com">
+    </fieldset>
+
+    <br><br>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" minlength="8">
+
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob">
+
+    <br><br>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+    </fieldset>
+
+    <br><br>
+
+    <label for="course">Course</label>
+    <select id="course" name="course">
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="javascript">JavaScript</option>
+    </select>
+
+    <br><br>
+
+    <fieldset>
+      <legend>Interests</legend>
+      <input type="checkbox" id="music" name="interests" value="music">
+      <label for="music">Music</label>
+
+      <input type="checkbox" id="sports" name="interests" value="sports">
+      <label for="sports">Sports</label>
+
+      <input type="checkbox" id="coding" name="interests" value="coding">
+      <label for="coding">Coding</label>
+    </fieldset>
+
+    <br><br>
+
+    <label for="message">Message</label>
+    <br>
+    <textarea id="message" name="message" rows="4" placeholder="Write a message here"></textarea>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+
+</body>
+</html>
